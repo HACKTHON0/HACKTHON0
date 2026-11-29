@@ -1,6 +1,4 @@
-<p align="center">
-    <img src="soviet-art.svg" alt="Umtan profile banner" />
-</p>
+<h1 align="center">HACKTHON0</h1>
 <p align="center"><strong>Firmware Builder</strong></p>
 <p align="center">
     <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++" />
