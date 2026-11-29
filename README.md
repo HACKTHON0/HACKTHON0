@@ -1,3 +1,14 @@
+<p align="center">
+    <img src="soviet-art.svg" alt="Umtan profile banner" />
+</p>
+<p align="center"><strong>Firmware Builder</strong></p>
+<p align="center">
+    <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++" />
+    <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+    <img src="https://img.shields.io/badge/Espressif-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="Espressif" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
 $$\color{red}\text{This program is still in beta stage.}$$
 $$\color{red}\text{Chương trình này vẫn đang ở giai đoạn beta.}$$
 $$\color{red}\text{Due to some problems in the firmware, there is an auto restart problem.}$$
