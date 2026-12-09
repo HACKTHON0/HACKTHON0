@@ -15,7 +15,7 @@ $$\color{red}\text{Do firmware có một số vấn đề nên có hiện tượ
 <p align="center">Code by : Enzo DIY and Hackthon</p>
 
 <div align="center">
-  <img src="https://github.com/umtan234.png?v=4" width="180" height="180" alt="Imran's GitHub profile picture" />
+Telegram AI Bot: https://t.me/hackthon_ai_bot
 
 
   # Hi, I'm Imran 👋
