@@ -9,7 +9,6 @@
 <p align="center">Code by : Enzo dev and Hackthon-DiY</p>
 
 <div align="center">
-Telegram AI Bot: https://t.me/hackthon_ai_bot
 
 
   # Hi, I'm Imran 👋
