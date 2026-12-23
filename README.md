@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-<p align="center">Code by : Enzo dev and Hackthon-DiY</p>
+<p align="center">Code by: Hackthon-DiY</p>
 
 <div align="center">
 
